@@ -1,6 +1,6 @@
 # Power Automate · Beginner to expert
 
-[1. SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners) → [2. Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners) → **3. Power Automate**
+[1. SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners) → [2. Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners) → **3. Power Automate** → [4. Dataverse](https://github.com/pullagoramouika/dataverse-for-beginners)
 
 **12 lessons · 4 levels · 12 interview questions · 1 assessed capstone**
 
