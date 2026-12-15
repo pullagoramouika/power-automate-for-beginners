@@ -1,43 +1,45 @@
-# Power Automate for beginners
-
-**Training request workshop · 3 of 3**
+# Power Automate · Beginner to expert
 
 [1. SharePoint Online](https://github.com/pullagoramouika/sharepoint-online-for-beginners) → [2. Power Apps](https://github.com/pullagoramouika/power-apps-for-beginners) → **3. Power Automate**
 
-## Automate a training approval
+**12 lessons · 4 levels · 12 interview questions · 1 assessed capstone**
 
-A **trigger** starts a flow. An **action** performs a task. A **condition** chooses a path using a result from an earlier action.
+Build a training approval service that routes costs, tracks decisions and gives an operator a way to recover stalled work.
 
-You need the [practice list](https://github.com/pullagoramouika/sharepoint-online-for-beginners), access to [Power Automate](https://make.powerautomate.com), and permission to use SharePoint, Approvals and Outlook. The app is optional. Use fictional data and your own test mailbox for every recipient.
+## Start here
 
-### 1 · Start once per request
+Use a Power Automate maker account, SharePoint, Approvals and Outlook. [Build the practice list](https://github.com/pullagoramouika/sharepoint-online-for-beginners/blob/main/WORKSHOP.md) first. Use your own test mailbox for every recipient. Use fictional data in an isolated environment. Advanced exercises may require help from a tenant administrator or access to a separate test environment.
 
-Create an **Automated cloud flow** named **Training review**. Choose SharePoint **When an item is created**. Select your practice site and TrainingRequests. A creation trigger avoids starting another approval when the flow updates the item.
+**New here?** Begin with lesson 1. **Already built the [original workshop](WORKSHOP.md)?** Run the [practice checks](PRACTICE.md) and continue at lesson 4.
 
-### 2 · Ask for a decision
+Work through one level per week at your own pace. Save a screenshot, an expected result and one failed test with its fix for every lab. Each lesson ends with an interview question and a hidden model answer.
 
-Add **Start and wait for an approval**. Choose **Approve/Reject – First to respond**. Assign it to yourself. In the title, type “Training request” and insert ID and Title from the trigger using dynamic content. Include CourseDate and Cost in Details.
+### Foundations
 
-### 3 · Write back to the same item
+- [ ] [1. Triggers and actions](lessons/01-triggers-and-actions.md)
+- [ ] [2. Dynamic content and data types](lessons/02-dynamic-content-and-data-types.md)
+- [ ] [3. Approvals and conditions](lessons/03-approvals-and-conditions.md)
 
-Add a Condition comparing **Outcome** from the approval to the text **Approve**. Add a SharePoint **Update item** action in each branch.
+### Intermediate
 
-| Field | Yes branch | No branch |
-|---|---|---|
-| Site and list | Same as trigger | Same as trigger |
-| Id | Trigger ID | Trigger ID |
-| Title, CourseDate, Cost | Original trigger values | Original trigger values |
-| Status Value | Approved | Rejected |
-| ReviewNotes | Responses Comments | Responses Comments |
+- [ ] [4. Collections and summaries](lessons/04-collections-and-summaries.md)
+- [ ] [5. Schedules and time zones](lessons/05-schedules-and-time-zones.md)
+- [ ] [6. Routing with conditions and switches](lessons/06-routing-with-conditions-and-switches.md)
 
-The approval ID identifies a decision. The SharePoint ID identifies the row to update. Select the latter. Comments may create an **Apply to each** loop because responses are a collection. Keep the update inside that loop for this single reviewer.
+### Advanced
 
-### 4 · Notify and test
+- [ ] [7. Scopes and failure handling](lessons/07-scopes-and-failure-handling.md)
+- [ ] [8. Duplicate prevention and concurrency](lessons/08-duplicate-prevention-and-concurrency.md)
+- [ ] [9. Timeouts and escalation](lessons/09-timeouts-and-escalation.md)
 
-After each branch’s update, outside any response loop but inside the branch, add **Send an email (V2)** to your own mailbox. Include the course title, decision and trigger’s Link to item. Save the flow. Create a fresh request and respond from **Approvals**. Check run history, the original list item and your inbox.
+### Expert
 
-[Run the end-to-end tests](./PRACTICE.md) · [Microsoft approval tutorial](https://learn.microsoft.com/en-us/power-automate/modern-approvals)
+- [ ] [10. Pagination and monitoring](lessons/10-pagination-and-monitoring.md)
+- [ ] [11. Solutions and ownership](lessons/11-solutions-and-ownership.md)
+- [ ] [12. Capstone resilient approval service](lessons/12-capstone-resilient-approval-service.md)
 
----
+## Finish the course
 
-[More from Mounika Pullagora](https://github.com/pullagoramouika)
+[Assessment and portfolio checklist](ASSESSMENT.md) · [Mounika Pullagora](https://github.com/pullagoramouika)
+
+These are guided builds and reference files. You create and test the solution in your own environment.
